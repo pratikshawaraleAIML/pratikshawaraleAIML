@@ -1,4 +1,16 @@
 
+🌸 Hello everyone! 
+
+✨ My name is **Pratiksha Warale**.
+
+🎓 I am an AIML Engineering student.
+
+💻 I love learning new technologies and exploring Artificial Intelligence.
+
+🚀 My dream is to become a successful engineer.
+
+🌟 Thank you!
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Pratiksha Warale) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pratiksha Warale) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@pratiksha_XYZ) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Pratiksha Warale) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikshawarale6@gmail.com) 
 
